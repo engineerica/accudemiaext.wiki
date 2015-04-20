@@ -53,7 +53,7 @@ Important: Your developer key lets you login as any user in Accudemia without as
 
 ## Before Start: Get your Developer Keys! ##
 
-In order to learn how to get your developer key, please read the related article: YourDeveloperKey.
+In order to learn how to get your developer key, please read the related article: [Get your developer keys](YourDeveloperKey).
 
 **WARNING: Copy and keep your developer key secure. If the key is stolen, other users can gain access to your information.**
 
