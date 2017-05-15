@@ -4,17 +4,17 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 
 |Table|Imported?|Notes|
 |:----|:--------|:----|
-|Terms|
+|**Terms**|
 |Name - text (length: 50)|Required|Primary Key|
 |Start Date - date/time|Required|  |
 |End Date - date/time|Required|  |
-|Center|
+|**Center**|
 |Name - text (length: 255)|Required|Primary Key|
 |User Group Table|
 |Name - text (length: 255)|Required|Primary Key|
-|Classroom|
+|**Classroom**|
 |Name - text (length: 255)|Required|Primary Key|
-|Student|
+|**Student**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
@@ -29,7 +29,7 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: unlimited)|Optional|  |
 |Active - boolean|Optional|  |
-|Tutor|
+|**Tutor**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
@@ -44,7 +44,7 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: 255)|Optional|  |
 |Active - boolean|Optional|  |
-|Instructor|
+|**Instructor**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
@@ -59,7 +59,7 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: 255)|Optional|  |
 |Active - boolean|Optional|  |
-|Subject Area|
+|**Subject Areas**|
 |Name - text (length: 255)|Required|Primary Key|
 |Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key|
 |Code - text (length: 15)|Required|Prefix+Code=Secondary Key|
