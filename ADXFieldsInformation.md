@@ -2,21 +2,23 @@
 
 Accudemia Data Exchange (ADX) internal database uses the following columns. This information should not care users as the fields are long enough for most users, however if you are developing for ADX it might be helpful:
 
+
+
 |Table|Imported?|Notes|
-|----|--------|----|
+|***|
 |**Terms**|
 |Name - text (length: 50)|Required|Primary Key|
 |Start Date - date (MM/DD/YYYY)|Required|  |
 |End Date - date (MM/DD/YYYY)|Required|  |
-|----|--------|----|
+|***|
 |**Center**|
 |Name - text (length: 255)|Required|Primary Key|
 |User Group Table|
 |Name - text (length: 255)|Required|Primary Key|
-|----|--------|----|
+|***|
 |**Classroom**|
 |Name - text (length: 255)|Required|Primary Key|
-|----|--------|----|
+|***|
 |**Student**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
@@ -32,7 +34,7 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: unlimited)|Optional|  |
 |Active - boolean (True/False)|Optional|  |
-|----|--------|----|
+|***|
 |**Tutor**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
@@ -48,7 +50,7 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: 255)|Optional|  |
 |Active - boolean (True/False)|Optional|  |
-|----|--------|----|
+|***|
 |**Instructor**|
 |User ID - text (length: 30)|Required|Primary Key|
 |First Name - text (length: 255)|Required|  |
@@ -64,13 +66,13 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Zip Code - text (length: 255)|Optional|  |
 |Comments - text (length: 255)|Optional|  |
 |Active - boolean (True/False)|Optional|  |
-|----|--------|----|
+|***|
 |**Subject Areas**|
 |Name - text (length: 255)|Required|Primary Key|
 |Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key|
 |Code - text (length: 15)|Required|Prefix+Code=Secondary Key|
 |Description - text (length: unlimited)|Optional|  |
-|----|--------|----|
+|***|
 |**Class**|
 |Registration Number - text (length: 30)|Required|Primary Key|
 |Short Name - text (length: 100)|Required|Secondary Key|
