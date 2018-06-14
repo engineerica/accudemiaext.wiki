@@ -9,6 +9,9 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 | ------------- | ------------- | ------------- |
 | Field | Imported? | Notes |
 
+
+
+
 |**Terms**|
 |Name - text (length: 50)|Required|Primary Key|
 |Start Date - date (MM/DD/YYYY)|Required|  |
