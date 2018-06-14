@@ -78,8 +78,8 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 |Short Name - text (length: 100)|Required|Secondary Key|
 |Postfix - text (length: 15)|Required|[Subject Area Prefix]+[Subject Area Code]+[ClassPostfix]=ClassID (Tertiary Key)|
 |Class's Days of Week - (mon/tue/wed/thu/fri/sat/sun)|Optional|_Required for Classroom Attendance_|
-|Class's Start Time - time (HH:MM)|Optional|_Required for Classroom Attendance_|
-|Class's End Time - time (HH:MM)|Optional|_Required for Classroom Attendance_|
+|Class's Start Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
+|Class's End Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
 |Other - text (length: 20)|Optional|  |
 |Comments - text (length: 200)|Optional|  |
 |Cut-off - number|Optional|  |
