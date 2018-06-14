@@ -4,9 +4,8 @@ Accudemia Data Exchange (ADX) internal database uses the following columns. This
 
 
 
-|Legend:|
-|:----|:--------|:----|
 |Table|
+|:----|:--------|:----|
 |Field|Imported?|Notes|
 
 ***
