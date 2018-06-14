@@ -2,18 +2,11 @@
 
 Accudemia Data Exchange (ADX) internal database uses the following columns. This information should not care users as the fields are long enough for most users, however if you are developing for ADX it might be helpful:
 
-
-
-
 | **Table** | | |
 | ------------- | ------------- | ------------- |
 | Field | Imported? | Notes |
-
-
-
-
+| *** | *** | *** |
 |**Terms**| | |
-| ------------- | ------------- | ------------- |
 |Name - text (length: 50)|Required|Primary Key|
 |Start Date - date (MM/DD/YYYY)|Required|  |
 |End Date - date (MM/DD/YYYY)|Required|  |
