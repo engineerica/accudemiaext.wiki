@@ -1,6 +1,6 @@
 # Introduction #
 
-Accudemia Data Exchange (ADX) internal database uses the following columns. This information should not care users as the fields are long enough for most users, however if you are developing for ADX it might be helpful:
+Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud servers internal SQL databases that use the following columns. This information should help most users build the import files needed as the fields lengths, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX it might also be extremely helpful:
 
 | **Table** | | |
 | ------------------ | ---------- | ------------------ |
