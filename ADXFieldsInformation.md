@@ -13,7 +13,8 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 | ____________________________________ | __________ | __________________ |
 | **Center** | | |
 |Name - text (length: 255)|Required|Primary Key|
-|User Group Table|
+| ____________________________________ | __________ | __________________ |
+| **User Group Table** |
 |Name - text (length: 255)|Required|Primary Key|
 | ____________________________________ | __________ | __________________ |
 | **Classroom** | | |
