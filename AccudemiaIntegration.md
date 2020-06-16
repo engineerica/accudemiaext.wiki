@@ -125,7 +125,7 @@ Please check out [the example](http://code.google.com/p/accudemiaext/source/brow
 	string forwardUrl = Request.QueryString["fwd"] ?? "";
 	if (string.IsNullOrEmpty(forwardUrl))
 	{
-		forwardUrl = "/Private/Main.aspx";
+		forwardUrl = "/private/home";
 	}
 
 	string specifiedReferer = Request["Referer"];
@@ -173,7 +173,7 @@ It all depends on how your application works. If you are not sure about it, plea
 Also, you can have other links to access specific pages of Accudemia. If you want your users to see a link pointing to _Create New Appointment_, for example, add the following:
 
 ```
-<a href="/RedirectAccudemia.aspx?fwd=/Private/Appointments/OpenSlots.aspx">Create New Appointment in Accudemia</a>
+<a href="/RedirectAccudemia.aspx?fwd=/private/appointments/start">Create New Appointment in Accudemia</a>
 ```
 
 For a complete working example, please download the code from:
@@ -237,7 +237,7 @@ switch($status_code) {
 		}
 		else
 		{
-			$forwardUrl = "/Private/Main.aspx";
+			$forwardUrl = "/private/home";
 		}
 		
 		
@@ -271,7 +271,7 @@ switch($status_code) {
 			
 		$referer = urlencode($referer);
 		
-		// Example URL: https://yourcollege.accudemia.net/?token=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&fwd=/Private/Appointments/List.aspx
+		// Example URL: https://yourcollege.accudemia.net/?token=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&fwd=/private/appointments/view
 		$redirectUrl = "https://$domain/?token=$szContents&fwd=$forwardUrl&Referer=$referer";
 		
 		header( "Location: $redirectUrl" );
@@ -328,7 +328,7 @@ If you are not sure about it, please ask your application developer for more hel
 Also, you can have other links to access specific pages of Accudemia. If you want your users to see a link pointing to _Create New Appointment_, for example, add the following:
 
 ```
-<a href="/RedirectAccudemia.php?fwd=/Private/Appointments/OpenSlots.aspx">Create New Appointment in Accudemia</a>
+<a href="/RedirectAccudemia.php?fwd=/private/appointments/start">Create New Appointment in Accudemia</a>
 ```
 
 For a complete working example, please download the code from:
