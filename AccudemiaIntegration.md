@@ -1,7 +1,10 @@
-Table of Contents:
-
 
 # Single Sign-On #
+
+> **NOTE:** This guide describes how to configure SSO by building a custom integration. 
+> 
+> It's recommended to use SAML SSO instead whenever possible. Read [how to set up SAML SSO in Accudemia](https://desk.zoho.com/portal/engineerica/en/kb/articles/accudemia-7-0-how-do-i-enable-saml-sso-single-sign-on-for-my-account).
+
 
 ## Introduction ##
 
