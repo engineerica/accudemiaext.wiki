@@ -26,6 +26,10 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
 |User Alternate ID - text (length: 30)|Optional|  |
+|User Other ID 1 - text (length: 30)|Optional|  |
+|User Other ID 2 - text (length: 30)|Optional|  |
+|User Other ID 3 - text (length: 30)|Optional|  |
+|User Other ID 4 - text (length: 30)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional|  |
@@ -42,6 +46,10 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
 |User Alternate ID - text (length: 30)|Optional|  |
+|User Other ID 1 - text (length: 30)|Optional|  |
+|User Other ID 2 - text (length: 30)|Optional|  |
+|User Other ID 3 - text (length: 30)|Optional|  |
+|User Other ID 4 - text (length: 30)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional|  |
@@ -58,6 +66,10 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
 |User Alternate ID - text (length: 30)|Optional|  |
+|User Other ID 1 - text (length: 30)|Optional|  |
+|User Other ID 2 - text (length: 30)|Optional|  |
+|User Other ID 3 - text (length: 30)|Optional|  |
+|User Other ID 4 - text (length: 30)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional|  |
@@ -99,37 +111,49 @@ If you are using the CSV Data Source, boolean fields can be specified using any 
 The ADX engine finds duplicates in only the key fields of each entity. That way if you have multiple users with the same name but with different IDs, multiple users are imported.
 
 The key fields used for finding duplicates are the following:
-
-
+***
 Term:
   * Records with the same _Term Name_ are considered duplicates, and thus only one is kept.
+***
 Center:
   * Records with the same _Center Name_ are considered duplicates, and thus only one is kept.
+***
+Classroom:
+  * Records with the same _Classroom Name_ are considered duplicates, and thus only one is kept.
+***
 Student:
-  * Records with the same _Student User ID_ are considered duplicates, and thus only one  is kept.
+  * Records with the same _Student User ID_ are considered duplicates, and thus only one is kept.
+***
 Tutor:
   * Records with the same _Tutor User ID_ are considered duplicates, and thus only one is kept.
+***
 Instructor:
   * Records with the same _Instructor User ID_ are considered duplicates, and thus only one is kept.
+***
 Subject Area:
-  * Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
-  * Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
+  - Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
+  - Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
+***
 Class:
-  * Records with the same _Class Registration Number (CRN)_ are considered duplicates, and thus only one is kept.
-  * Records with the same _Class Short Name_ are considered duplicates, and thus only one is kept.
-  * Records with the same _Subject Area Name_, _Term Name_ and _Postfix_ are considered duplicates, and thus only one is kept.
+  - Records with the same _Class Registration Number (CRN)_ are considered duplicates, and thus only one is kept.
+  - Records with the same _Class Short Name_ are considered duplicates, and thus only one is kept.
+  - Records with the same _Subject Area Name_, _Term Name_, and _Postfix_ are considered duplicates, and thus only one is kept.
+***
 Student Enrollment:
   * Records with the same _Student User ID_ and _Class Registration Number (CRN)_ or _Class Short Name_ are considered duplicates, and thus only one is kept.
+***
 Tutor Assignment:
-  * Records with the same _Tutor User ID_, _Subject Area Name_ and _Term Name_ are considered duplicates, and thus only one is kept.
+  * Records with the same _Tutor User ID_, _Subject Area Name_, and _Term Name_ are considered duplicates, and thus only one is kept.
+***
 Instructor Assignment:
   * Records with the same _Instructor User ID_ and _Class Registration Number (CRN)_ or _Class Short Name_ are considered duplicates, and thus only one is kept.
-Center:
-  * Records with the same _Center Name_ are considered duplicates, and thus only one is kept.
+***
 User Group:
   * Records with the same _User Group Name_ are considered duplicates, and thus only one is kept.
+***
 User Group Members:
   * Records with the same _User Group Name_ and _Student User ID_ are considered duplicates, and thus only one is kept.
-Subject Area - Center Assignment
+***
+Center Assignment (Subject Areas assigned to Center)
   * Records with the same _Subject Area Name_ and _Center Name_ are considered duplicates, and thus only one is kept.
 ***
