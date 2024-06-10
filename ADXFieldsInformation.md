@@ -1,6 +1,6 @@
 # Introduction #
 
-Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud servers internal SQL databases that use the following columns. This information should help most users build the import files needed as the fields lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX it might also be extremely helpful:
+Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX it might also be extremely helpful:
 
 | **Table** | | |
 | ------------------ | ---------- | ------------------ |
@@ -8,8 +8,8 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 | ____________________________________ | __________ | __________________ |
 | **Terms** | | |
 |Name - text (length: 50)|Required|Primary Key|
-|Start Date - date (MM/DD/YYYY)|Required|  |
-|End Date - date (MM/DD/YYYY)|Required|  |
+|Start Date - Date (MM/DD/YYYY)|Required|  |
+|End Date - Date (MM/DD/YYYY)|Required|  |
 | ____________________________________ | __________ | __________________ |
 | **Center** | | |
 |Name - text (length: 255)|Required|Primary Key|
@@ -90,7 +90,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Registration Number - text (length: 30)|Required|Primary Key|
 |Short Name - text (length: 100)|Required|Secondary Key|
 |Postfix - text (length: 15)|Required|[Subject Area Prefix]+[Subject Area Code]+[ClassPostfix]=ClassID (Tertiary Key)|
-|Class's Days of Week - (mon/tue/wed/thu/fri/sat/sun)|Optional|_Required for Classroom Attendance_|
+|Class's Days of Week - (Mon/Tue/Wed/Thu/Fri/Sat/Sun)|Optional|_Required for Classroom Attendance_|
 |Class's Start Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
 |Class's End Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
 |Other - text (length: 20)|Optional|  |
@@ -106,7 +106,7 @@ If you are using the CSV Data Source, boolean fields can be specified using any 
 ```
 
 
-## How does the ADX engine works? ##
+## How does the ADX import engine work? ##
 
 The ADX engine finds duplicates in only the key fields of each entity. That way if you have multiple users with the same name but with different IDs, multiple users are imported.
 
@@ -157,3 +157,42 @@ User Group Members:
 Center Assignment (Subject Areas assigned to Center)
   * Records with the same _Subject Area Name_ and _Center Name_ are considered duplicates, and thus only one is kept.
 ***
+
+# Export fields #
+
+When exporting data you have all the same fields above (that were on the import fields plus several additional areas based on data collected such as visits, appointments, and more. Check the available fields below:
+
+| **Table** | | |
+| ------------------ | ---------- | ------------------ |
+| **Field** | **Exportable?** | **Notes** |
+| ____________________________________ | __________ | __________________ |
+| Session Logs | | |
+| Log Type | Yes | Shows "Student" or "Tutor" Logs. |
+| Sign-in Time | Yes |  |
+| Sign-out Time | Yes |  |
+| Center Name | Yes |  |
+| User ID | Yes | User Primary Key (Student or Tutor) |
+| User First Name | Yes |  |
+| User Middle Name | Yes |  |
+| User Last Name | Yes |  |
+| User Alternate ID | Yes |  |
+| Tutor ID | Yes | Tutor Primary Key (Only shows on Student Logs) |
+| Tutor First Name | Yes |  |
+| Tutor Middle Name | Yes |  |
+| Tutor Last Name | Yes |  |
+| Instructor ID | Yes |  |
+| Instructor First Name | Yes |  |
+| Instructor Middle Name | Yes |  |
+| Instructor Last Name | Yes |  |
+| Subject Area / Course Name | Yes | Subject Area Primary Key |
+| Subject Area Code Prefix | Yes |  |
+| Subject Area Code | Yes |  |
+| Class Postfix | Yes |  |
+| Class Reg Number (CRN) | Yes |  |
+| Class Short Name | Yes | Class Area Primary Key |
+| Services | Yes |  |
+| Comments | Yes |  |
+| Log ID | Yes | Session Log Primary Key |
+| Appointment ID | Yes | Appointment Primary Key (Only shows if there's an assoc. appt.) |
+| ____________________________________ | __________ | __________________ |
+| Appointments | | |
