@@ -2,7 +2,7 @@
 
 Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud servers internal SQL databases that use the following columns. This information should help most users build the import files needed as the fields lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX it might also be extremely helpful:
 
-| **Table** | | |
+| **Table** |
 | ------------------ | ---------- | ------------------ |
 | **Field** | **Imported?** | **Notes** |
 | ____________________________________ | __________ | __________________ |
