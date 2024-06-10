@@ -160,7 +160,7 @@ The key fields used for finding duplicates are the following:
 
 # Export fields #
 
-When exporting data you have all the same fields above (that were on the import fields plus several additional areas based on data collected such as visits, appointments, and more. Check the available fields below:
+When exporting data you have all the same fields above (that were on the import tables/fields) plus several additional areas based on data collected such as visits, appointments, and more. Check the available fields below:
 
 | **Table** | | |
 | ------------------ | ---------- | ------------------ |
