@@ -112,49 +112,49 @@ The ADX engine finds duplicates in only the key fields of each entity. That way 
 
 The key fields used for finding duplicates are the following:
 ***
-Term:
+**Term:**
   * Records with the same _Term Name_ are considered duplicates, and thus only one is kept.
 ***
-Center:
+**Center:**
   * Records with the same _Center Name_ are considered duplicates, and thus only one is kept.
 ***
-Classroom:
+**Classroom:**
   * Records with the same _Classroom Name_ are considered duplicates, and thus only one is kept.
 ***
-Student:
+**Student:**
   * Records with the same _Student User ID_ are considered duplicates, and thus only one is kept.
 ***
-Tutor:
+**Tutor:**
   * Records with the same _Tutor User ID_ are considered duplicates, and thus only one is kept.
 ***
-Instructor:
+**Instructor:**
   * Records with the same _Instructor User ID_ are considered duplicates, and thus only one is kept.
 ***
-Subject Area / Courses:
+**Subject Area / Courses:**
   1. Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
   2. Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
 ***
-Class:
+**Class:**
   1. Records with the same _Class Registration Number (CRN)_ are considered duplicates, and thus only one is kept.
   2. Records with the same _Class Short Name_ are considered duplicates, and thus only one is kept.
   3. Records with the same _Subject Area Name_, _Term Name_, and _Postfix_ are considered duplicates, and thus only one is kept.
 ***
-Student Enrollment:
+**Student Enrollment:**
   * Records with the same _Student User ID_ and _Class Registration Number (CRN)_ or _Class Short Name_ are considered duplicates, and thus only one is kept.
 ***
-Tutor Assignment:
+**Tutor Assignment:**
   * Records with the same _Tutor User ID_, _Subject Area Name_, and _Term Name_ are considered duplicates, and thus only one is kept.
 ***
-Instructor Assignment:
+**Instructor Assignment:**
   * Records with the same _Instructor User ID_ and _Class Registration Number (CRN)_ or _Class Short Name_ are considered duplicates, and thus only one is kept.
 ***
-User Group:
+**User Group:**
   * Records with the same _User Group Name_ are considered duplicates, and thus only one is kept.
 ***
-User Group Members:
+**User Group Members:**
   * Records with the same _User Group Name_ and _Student User ID_ are considered duplicates, and thus only one is kept.
 ***
-Center Assignment (Subject Areas assigned to Center)
+**Center Assignment (Subject Areas assigned to Center)**
   * Records with the same _Subject Area Name_ and _Center Name_ are considered duplicates, and thus only one is kept.
 ***
 
@@ -166,33 +166,54 @@ When exporting data you have all the same fields above (that were on the import 
 | ------------------ | ---------- | ------------------ |
 | **Field** | **Exportable?** | **Notes** |
 | ____________________________________ | __________ | __________________ |
-| Session Logs | | |
-| Log Type | Yes | Shows "Student" or "Tutor" Logs. |
+| **Session Logs** | | |
+| Log Type | Yes | This shows if they are "Student" or "Tutor" Logs. |
 | Sign-in Time | Yes |  |
 | Sign-out Time | Yes |  |
 | Center Name | Yes |  |
-| User ID | Yes | User Primary Key (Student or Tutor) |
+| User ID | Yes | This is the User Primary Key (Student or Tutor). |
 | User First Name | Yes |  |
 | User Middle Name | Yes |  |
 | User Last Name | Yes |  |
 | User Alternate ID | Yes |  |
-| Tutor ID | Yes | Tutor Primary Key (Only shows on Student Logs) |
+| Tutor ID | Yes | This is the Tutor Primary Key (Only shows on Student Logs). |
 | Tutor First Name | Yes |  |
 | Tutor Middle Name | Yes |  |
 | Tutor Last Name | Yes |  |
-| Instructor ID | Yes |  |
+| Instructor ID | Yes | This is the Instructor Primary Key. |
 | Instructor First Name | Yes |  |
 | Instructor Middle Name | Yes |  |
 | Instructor Last Name | Yes |  |
-| Subject Area / Course Name | Yes | Subject Area Primary Key |
+| Subject Area / Course Name | Yes | This is the Subject Area Primary Key and "Unspecified" means they did not make this selection.|
 | Subject Area Code Prefix | Yes |  |
 | Subject Area Code | Yes |  |
 | Class Postfix | Yes |  |
 | Class Reg Number (CRN) | Yes |  |
-| Class Short Name | Yes | Class Area Primary Key |
-| Services | Yes |  |
+| Class Short Name | Yes | Class Area Primary Key. |
+| Services | Yes | If "Unspecified" then this means they did not make this selection. |
 | Comments | Yes |  |
 | Log ID | Yes | Session Log Primary Key |
-| Appointment ID | Yes | Appointment Primary Key (Only shows if there's an assoc. appt.) |
+| Appointment ID | Yes | This is the Appointment Primary Key (Only shows if there's an assoc. appt.) |
 | ____________________________________ | __________ | __________________ |
-| Appointments | | |
+| **Appointments** | | |
+| Semester Name | Yes | This is the Semester Primary Key. |
+| Center Name | Yes | This is the Center Primary Key. |
+| Student User ID | Yes | This is the Student Primary Key. |
+| Student First Name | Yes | |
+| Student Middle Name | Yes | |
+| Student Last Name | Yes | |
+| Tutor User ID | Yes | This is the Tutor Primary Key. |
+| Tutor First Name | Yes | |
+| Tutor Middle Name | Yes | |
+| Tutor Last Name | Yes | |
+| Appt. Start Time | Yes | |
+| Appt. End Time | Yes | |
+| Subject/Course Code | Yes | Combines the "Subject Area Code Prefix" and the "Subject Area Code")|
+| Subject Area Name | Yes | This is the Subject Area / Course Primary Key. |
+| Is No Show | Yes | |
+| Is Canceled | Yes | |
+| Is Voided | Yes | |
+| Excuse | Yes | |
+| Created By | Yes | This is the appointment scheduler. |
+| Notes | Yes | |
+| Appointment ID | Yes | This is the Appointment Primary Key (should match with Session Logs Appt. ID). |
