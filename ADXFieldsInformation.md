@@ -80,7 +80,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Comments - text (length: 255)|Optional|  |
 |Active - boolean (True/False)|Optional|  |
 | ____________________________________ | __________ | __________________ |
-| **Subject Areas** | | |
+| **Subject Areas / Courses** | | |
 |Name - text (length: 255)|Required|Primary Key|
 |Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key|
 |Code - text (length: 15)|Required|Prefix+Code=Secondary Key|
@@ -130,7 +130,7 @@ Tutor:
 Instructor:
   * Records with the same _Instructor User ID_ are considered duplicates, and thus only one is kept.
 ***
-Subject Area:
+Subject Area / Courses:
   1. Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
   2. Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
 ***
