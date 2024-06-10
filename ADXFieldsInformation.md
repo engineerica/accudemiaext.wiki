@@ -131,13 +131,13 @@ Instructor:
   * Records with the same _Instructor User ID_ are considered duplicates, and thus only one is kept.
 ***
 Subject Area:
-  - Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
-  - Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
+  1. Records with the same _Subject Area Name_ are considered duplicates, and thus only one is kept.
+  2. Records with the same _Prefix_ and _Code_ are considered duplicates, and thus only one is kept.
 ***
 Class:
-  - Records with the same _Class Registration Number (CRN)_ are considered duplicates, and thus only one is kept.
-  - Records with the same _Class Short Name_ are considered duplicates, and thus only one is kept.
-  - Records with the same _Subject Area Name_, _Term Name_, and _Postfix_ are considered duplicates, and thus only one is kept.
+  1. Records with the same _Class Registration Number (CRN)_ are considered duplicates, and thus only one is kept.
+  2. Records with the same _Class Short Name_ are considered duplicates, and thus only one is kept.
+  3. Records with the same _Subject Area Name_, _Term Name_, and _Postfix_ are considered duplicates, and thus only one is kept.
 ***
 Student Enrollment:
   * Records with the same _Student User ID_ and _Class Registration Number (CRN)_ or _Class Short Name_ are considered duplicates, and thus only one is kept.
