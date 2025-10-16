@@ -32,7 +32,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |User Other ID 4 - text (length: 30)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
-|Phone Number - text (length: 255)|Optional|  |
+|Phone Number - text (length: 255)|Optional| CELL, HOME, MAIN, or OTHER |
 |Address - text (length: 255)|Optional|  |
 |City - text (length: 255)|Optional|  |
 |State - text (length: 255)|Optional|  |
