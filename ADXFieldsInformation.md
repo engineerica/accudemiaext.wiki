@@ -1,6 +1,6 @@
 # Introduction #
 
-Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX it might also be extremely helpful:
+Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed, as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX, it might also be extremely helpful:
 
 | **Table** | | |
 | ------------------ | ---------- | ------------------ |
@@ -25,11 +25,11 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 30)|Optional|  |
-|User Other ID 1 - text (length: 30)|Optional|  |
-|User Other ID 2 - text (length: 30)|Optional|  |
-|User Other ID 3 - text (length: 30)|Optional|  |
-|User Other ID 4 - text (length: 30)|Optional|  |
+|User Alternate ID - text (length: 120)|Optional|  |
+|User Other ID 1 - text (length: 120)|Optional|  |
+|User Other ID 2 - text (length: 120)|Optional|  |
+|User Other ID 3 - text (length: 120)|Optional|  |
+|User Other ID 4 - text (length: 120)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional| CELL, HOME, MAIN, or OTHER |
@@ -45,11 +45,11 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 30)|Optional|  |
-|User Other ID 1 - text (length: 30)|Optional|  |
-|User Other ID 2 - text (length: 30)|Optional|  |
-|User Other ID 3 - text (length: 30)|Optional|  |
-|User Other ID 4 - text (length: 30)|Optional|  |
+|User Alternate ID - text (length: 120)|Optional|  |
+|User Other ID 1 - text (length: 120)|Optional|  |
+|User Other ID 2 - text (length: 120)|Optional|  |
+|User Other ID 3 - text (length: 120)|Optional|  |
+|User Other ID 4 - text (length: 120)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional|  |
@@ -65,11 +65,11 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |First Name - text (length: 255)|Required|  |
 |Middle Name - text (length: 255)|Optional|  |
 |Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 30)|Optional|  |
-|User Other ID 1 - text (length: 30)|Optional|  |
-|User Other ID 2 - text (length: 30)|Optional|  |
-|User Other ID 3 - text (length: 30)|Optional|  |
-|User Other ID 4 - text (length: 30)|Optional|  |
+|User Alternate ID - text (length: 120)|Optional|  |
+|User Other ID 1 - text (length: 120)|Optional|  |
+|User Other ID 2 - text (length: 120)|Optional|  |
+|User Other ID 3 - text (length: 120)|Optional|  |
+|User Other ID 4 - text (length: 120)|Optional|  |
 |Password - text (length: 512)|Optional|  |
 |Email - text (length: 255)|Optional|  |
 |Phone Number - text (length: 255)|Optional|  |
@@ -108,7 +108,7 @@ If you are using the CSV Data Source, boolean fields can be specified using any 
 
 ## How does the ADX import engine work? ##
 
-The ADX engine finds duplicates in only the key fields of each entity. That way if you have multiple users with the same name but with different IDs, multiple users are imported.
+The ADX engine finds duplicates in only the key fields of each entity. That way, if you have multiple users with the same name but with different IDs, multiple users are imported.
 
 The key fields used for finding duplicates are the following:
 ***
@@ -160,7 +160,7 @@ The key fields used for finding duplicates are the following:
 
 # Export fields #
 
-When exporting data you have all the same fields above (that were on the import tables/fields) plus several additional areas based on data collected such as visits, appointments, and more. Check the available fields below:
+When exporting data, you have all the same fields above (that were on the import tables/fields) plus several additional areas based on data collected, such as visits, appointments, and more. Check the available fields below:
 
 | **Table** | | |
 | ------------------ | ---------- | ------------------ |
@@ -184,7 +184,7 @@ When exporting data you have all the same fields above (that were on the import 
 | Instructor First Name | Yes |  |
 | Instructor Middle Name | Yes |  |
 | Instructor Last Name | Yes |  |
-| Subject Area / Course Name | Yes | This is the Subject Area Primary Key and "Unspecified" means they did not make this selection.|
+| Subject Area / Course Name | Yes | This is the Subject Area Primary Key, and "Unspecified" means they did not make this selection.|
 | Subject Area Code Prefix | Yes |  |
 | Subject Area Code | Yes |  |
 | Class Postfix | Yes |  |
