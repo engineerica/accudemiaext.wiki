@@ -3,23 +3,23 @@
 Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed, as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX, it might also be extremely helpful:
 
 | **Table** | | | |
-| ------------------ | ---------- | ------------------ | ------------------ |
-| **Field** | **Required for Creation** | **Notes** | **DB_Field_Name** |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ------------------ | ---------- | -------------------------- | ------------------ |
+| **Field** | **Required for Creation** | **Notes** | **DB_Name** |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Terms** | | | |
 |Name - text (length: 50)|Required|Primary Key| |
 |Start Date - Date (MM/DD/YYYY)|Required| | |
 |End Date - Date (MM/DD/YYYY)|Required| | |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Center** | | | |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **User Groups** |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Classroom** | | |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Student** | | | |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
@@ -39,7 +39,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: unlimited)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Tutor** | | | |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
@@ -59,7 +59,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: 255)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Instructor** | | | |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
@@ -79,13 +79,13 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: 255)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Subject Areas / Courses** | | | |
 |Name - text (length: 255)|Required|Primary Key| |
 |Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key| |
 |Code - text (length: 15)|Required|Prefix+Code=Secondary Key| |
 |Description - text (length: unlimited)|Optional| | |
-| ____________________________________ | __________ | __________________ | __________________ |
+| ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Class** | | | |
 |Registration Number - text (length: 30)|Required|Primary Key| |
 |Short Name - text (length: 100)|Required|Secondary Key| |
