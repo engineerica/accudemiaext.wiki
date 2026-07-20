@@ -4,7 +4,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 
 | **Table** | | | |
 | ------------------ | ---------- | -------------------------- | ------------------ |
-| **Field** | **Required for Creation** | **Notes** | **DB_Name** |
+| **Field** | **Required for Creation** | **Notes** | **DB_Field_Name** |
 | ____________________________________ | __________ | ______________________________________ | __________________ |
 | **Terms** | | | |
 |Name - text (length: 50)|Required|Primary Key| |
