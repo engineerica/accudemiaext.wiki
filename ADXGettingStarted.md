@@ -84,7 +84,7 @@ yield return member1;
 yield return member2;
 ```
 
-You can take a look to the other entities in the AccudemiaDataX.Core.Model namespace to import Centers, Tutors, Subject Areas, and much more. Take a look to the classes in [ADXFieldsInformation](ADXFieldsInformation.md) to view what can be imported.
+You can take a look to the other entities in the AccudemiaDataX.Core.Model namespace to import Centers, Tutors, Subject Areas, and much more. Take a look to the classes in [ADXFieldsInformation](https://github.com/engineerica/accudemiaext/wiki/ADXFieldsInformation) to view what can be imported.
 
 The other important method you have to implement is GetMappedEntities; it's really important because it tells Accudemia what entities or objects are you importing, and which fields of each one.
 
