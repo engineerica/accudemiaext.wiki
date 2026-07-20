@@ -2,107 +2,107 @@
 
 Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed, as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX, it might also be extremely helpful:
 
-| **Table** | | |
-| ------------------ | ---------- | ------------------ |
-| **Field** | **Imported?** | **Notes** |
-| ____________________________________ | __________ | __________________ |
-| **Terms** | | |
-|Name - text (length: 50)|Required|Primary Key|
-|Start Date - Date (MM/DD/YYYY)|Required|  |
-|End Date - Date (MM/DD/YYYY)|Required|  |
-| ____________________________________ | __________ | __________________ |
-| **Center** | | |
-|Name - text (length: 255)|Required|Primary Key|
-| ____________________________________ | __________ | __________________ |
+| **Table** | | | |
+| ------------------ | ---------- | ------------------ | ------------------ |
+| **Field** | **Required for Creation** | **Notes** | **DB_Field_Name** |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Terms** | | | |
+|Name - text (length: 50)|Required|Primary Key| |
+|Start Date - Date (MM/DD/YYYY)|Required| | |
+|End Date - Date (MM/DD/YYYY)|Required| | |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Center** | | | |
+|Name - text (length: 255)|Required|Primary Key| |
+| ____________________________________ | __________ | __________________ | __________________ |
 | **User Groups** |
-|Name - text (length: 255)|Required|Primary Key|
-| ____________________________________ | __________ | __________________ |
+|Name - text (length: 255)|Required|Primary Key| |
+| ____________________________________ | __________ | __________________ | __________________ |
 | **Classroom** | | |
-|Name - text (length: 255)|Required|Primary Key|
-| ____________________________________ | __________ | __________________ |
-| **Student** | | |
-|User ID - text (length: 30)|Required|Primary Key|
-|First Name - text (length: 255)|Required|  |
-|Middle Name - text (length: 255)|Optional|  |
-|Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 120)|Optional|  |
-|User Other ID 1 - text (length: 120)|Optional|  |
-|User Other ID 2 - text (length: 120)|Optional|  |
-|User Other ID 3 - text (length: 120)|Optional|  |
-|User Other ID 4 - text (length: 120)|Optional|  |
-|Password - text (length: 512)|Optional|  |
-|Email - text (length: 255)|Optional|  |
-|Phone Number - text (length: 255)|Optional| CELL, HOME, MAIN, or OTHER |
-|Address - text (length: 255)|Optional|  |
-|City - text (length: 255)|Optional|  |
-|State - text (length: 255)|Optional|  |
-|Zip Code - text (length: 255)|Optional|  |
-|Comments - text (length: unlimited)|Optional|  |
-|Active - boolean (True/False)|Optional|  |
-| ____________________________________ | __________ | __________________ |
-| **Tutor** | | |
-|User ID - text (length: 30)|Required|Primary Key|
-|First Name - text (length: 255)|Required|  |
-|Middle Name - text (length: 255)|Optional|  |
-|Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 120)|Optional|  |
-|User Other ID 1 - text (length: 120)|Optional|  |
-|User Other ID 2 - text (length: 120)|Optional|  |
-|User Other ID 3 - text (length: 120)|Optional|  |
-|User Other ID 4 - text (length: 120)|Optional|  |
-|Password - text (length: 512)|Optional|  |
-|Email - text (length: 255)|Optional|  |
-|Phone Number - text (length: 255)|Optional|  |
-|Address - text (length: 255)|Optional|  |
-|City - text (length: 255)|Optional|  |
-|State - text (length: 255)|Optional|  |
-|Zip Code - text (length: 255)|Optional|  |
-|Comments - text (length: 255)|Optional|  |
-|Active - boolean (True/False)|Optional|  |
-| ____________________________________ | __________ | __________________ |
-| **Instructor** | | |
-|User ID - text (length: 30)|Required|Primary Key|
-|First Name - text (length: 255)|Required|  |
-|Middle Name - text (length: 255)|Optional|  |
-|Last Name - text (length: 255)|Required|  |
-|User Alternate ID - text (length: 120)|Optional|  |
-|User Other ID 1 - text (length: 120)|Optional|  |
-|User Other ID 2 - text (length: 120)|Optional|  |
-|User Other ID 3 - text (length: 120)|Optional|  |
-|User Other ID 4 - text (length: 120)|Optional|  |
-|Password - text (length: 512)|Optional|  |
-|Email - text (length: 255)|Optional|  |
-|Phone Number - text (length: 255)|Optional|  |
-|Address - text (length: 255)|Optional|  |
-|City - text (length: 255)|Optional|  |
-|State - text (length: 255)|Optional|  |
-|Zip Code - text (length: 255)|Optional|  |
-|Comments - text (length: 255)|Optional|  |
-|Active - boolean (True/False)|Optional|  |
-| ____________________________________ | __________ | __________________ |
-| **Subject Areas / Courses** | | |
-|Name - text (length: 255)|Required|Primary Key|
-|Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key|
-|Code - text (length: 15)|Required|Prefix+Code=Secondary Key|
-|Description - text (length: unlimited)|Optional|  |
-| ____________________________________ | __________ | __________________ |
-| **Class** | | |
-|Registration Number - text (length: 30)|Required|Primary Key|
-|Short Name - text (length: 100)|Required|Secondary Key|
-|Postfix - text (length: 15)|Required|[Subject Area Prefix]+[Subject Area Code]+[ClassPostfix]=ClassID (Tertiary Key)|
-|Class's Days of Week - (Mon/Tue/Wed/Thu/Fri/Sat/Sun)|Optional|_Required for Classroom Attendance_|
-|Class's Start Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
-|Class's End Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_|
-|Other - text (length: 20)|Optional|  |
-|Comments - text (length: 200)|Optional|  |
-|Cut-off - number|Optional|  |
-|Tardy - number|Optional|  |
-|Active - boolean (True/False)|Optional|  |
+|Name - text (length: 255)|Required|Primary Key| |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Student** | | | |
+|User ID - text (length: 30)|Required|Primary Key| |
+|First Name - text (length: 255)|Required| | |
+|Middle Name - text (length: 255)|Optional| | |
+|Last Name - text (length: 255)|Required| | |
+|User Alternate ID - text (length: 120)|Optional| | |
+|User Other ID 1 - text (length: 120)|Optional| | |
+|User Other ID 2 - text (length: 120)|Optional| | |
+|User Other ID 3 - text (length: 120)|Optional| | |
+|User Other ID 4 - text (length: 120)|Optional| | |
+|Password - text (length: 512)|Optional| | |
+|Email - text (length: 255)|Optional| | |
+|Phone Number - text (length: 255)|Optional| CELL, HOME, MAIN, or OTHER | |
+|Address - text (length: 255)|Optional| | |
+|City - text (length: 255)|Optional| | |
+|State - text (length: 255)|Optional| | |
+|Zip Code - text (length: 255)|Optional| | |
+|Comments - text (length: unlimited)|Optional| | |
+|Active - boolean (True/False)|Optional| | |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Tutor** | | | |
+|User ID - text (length: 30)|Required|Primary Key| |
+|First Name - text (length: 255)|Required| | |
+|Middle Name - text (length: 255)|Optional| | |
+|Last Name - text (length: 255)|Required| | |
+|User Alternate ID - text (length: 120)|Optional| | |
+|User Other ID 1 - text (length: 120)|Optional| | |
+|User Other ID 2 - text (length: 120)|Optional| | |
+|User Other ID 3 - text (length: 120)|Optional| | |
+|User Other ID 4 - text (length: 120)|Optional| | |
+|Password - text (length: 512)|Optional| | |
+|Email - text (length: 255)|Optional| | |
+|Phone Number - text (length: 255)|Optional| | |
+|Address - text (length: 255)|Optional| | |
+|City - text (length: 255)|Optional| | |
+|State - text (length: 255)|Optional| | |
+|Zip Code - text (length: 255)|Optional| | |
+|Comments - text (length: 255)|Optional| | |
+|Active - boolean (True/False)|Optional| | |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Instructor** | | | |
+|User ID - text (length: 30)|Required|Primary Key| |
+|First Name - text (length: 255)|Required| | |
+|Middle Name - text (length: 255)|Optional| | |
+|Last Name - text (length: 255)|Required| | |
+|User Alternate ID - text (length: 120)|Optional| | |
+|User Other ID 1 - text (length: 120)|Optional| | |
+|User Other ID 2 - text (length: 120)|Optional| | |
+|User Other ID 3 - text (length: 120)|Optional| | |
+|User Other ID 4 - text (length: 120)|Optional| | |
+|Password - text (length: 512)|Optional| | |
+|Email - text (length: 255)|Optional| | |
+|Phone Number - text (length: 255)|Optional| | |
+|Address - text (length: 255)|Optional| | |
+|City - text (length: 255)|Optional| | |
+|State - text (length: 255)|Optional| | |
+|Zip Code - text (length: 255)|Optional| | |
+|Comments - text (length: 255)|Optional| | |
+|Active - boolean (True/False)|Optional| | |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Subject Areas / Courses** | | | |
+|Name - text (length: 255)|Required|Primary Key| |
+|Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key| |
+|Code - text (length: 15)|Required|Prefix+Code=Secondary Key| |
+|Description - text (length: unlimited)|Optional| | |
+| ____________________________________ | __________ | __________________ | __________________ |
+| **Class** | | | |
+|Registration Number - text (length: 30)|Required|Primary Key| |
+|Short Name - text (length: 100)|Required|Secondary Key| |
+|Postfix - text (length: 15)|Required|[Subject Area Prefix]+[Subject Area Code]+[ClassPostfix]=ClassID (Tertiary Key)| |
+|Class's Days of Week - (Mon/Tue/Wed/Thu/Fri/Sat/Sun)|Optional|_Required for Classroom Attendance_| |
+|Class's Start Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_| |
+|Class's End Time - military time (HH:MM)|Optional|_Required for Classroom Attendance_| |
+|Other - text (length: 20)|Optional| | |
+|Comments - text (length: 200)|Optional| | |
+|Cut-off - number|Optional| | |
+|Tardy - number|Optional| | |
+|Active - boolean (True/False)|Optional| | |
 
 If you are using the CSV Data Source, boolean fields can be specified using any of the following value pairs:
 
 ```
-1/0, Y/N, T/F, True/False, Yes/No (all case insensitive)
+1/0, Y/N, T/F, True/False, Yes/No (all case-insensitive)
 ```
 
 
@@ -168,30 +168,30 @@ When exporting data, you have all the same fields above (that were on the import
 | ____________________________________ | __________ | __________________ |
 | **Session Logs** | | |
 | Log Type | Yes | This shows if they are "Student" or "Tutor" Logs. |
-| Sign-in Time | Yes |  |
-| Sign-out Time | Yes |  |
-| Center Name | Yes |  |
+| Sign-in Time | Yes | |
+| Sign-out Time | Yes | |
+| Center Name | Yes | |
 | User ID | Yes | This is the User Primary Key (Student or Tutor). |
-| User First Name | Yes |  |
-| User Middle Name | Yes |  |
-| User Last Name | Yes |  |
-| User Alternate ID | Yes |  |
+| User First Name | Yes | |
+| User Middle Name | Yes | |
+| User Last Name | Yes | |
+| User Alternate ID | Yes | |
 | Tutor ID | Yes | This is the Tutor Primary Key (Only shows on Student Logs). |
-| Tutor First Name | Yes |  |
-| Tutor Middle Name | Yes |  |
-| Tutor Last Name | Yes |  |
+| Tutor First Name | Yes | |
+| Tutor Middle Name | Yes | |
+| Tutor Last Name | Yes | |
 | Instructor ID | Yes | This is the Instructor Primary Key. |
-| Instructor First Name | Yes |  |
-| Instructor Middle Name | Yes |  |
-| Instructor Last Name | Yes |  |
+| Instructor First Name | Yes | |
+| Instructor Middle Name | Yes | |
+| Instructor Last Name | Yes | |
 | Subject Area / Course Name | Yes | This is the Subject Area Primary Key, and "Unspecified" means they did not make this selection.|
-| Subject Area Code Prefix | Yes |  |
-| Subject Area Code | Yes |  |
-| Class Postfix | Yes |  |
-| Class Reg Number (CRN) | Yes |  |
+| Subject Area Code Prefix | Yes | |
+| Subject Area Code | Yes | |
+| Class Postfix | Yes | |
+| Class Reg Number (CRN) | Yes | |
 | Class Short Name | Yes | Class Area Primary Key. |
 | Services | Yes | If "Unspecified" then this means they did not make this selection. |
-| Comments | Yes |  |
+| Comments | Yes | |
 | Log ID | Yes | Session Log Primary Key |
 | Appointment ID | Yes | This is the Appointment Primary Key (Only shows if there's an assoc. appt.) |
 | ____________________________________ | __________ | __________________ |
