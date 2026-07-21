@@ -2,25 +2,19 @@
 
 Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon cloud server's internal SQL databases that use the following columns. This information should help most users build the import files needed, as the field lengths are provided, key fields are identified, and the field formats are shown.  If you are developing a plug-in for ADX, it might also be extremely helpful:
 
-| **Table** | | | |
-| ------------------ | ---------- | -------------------------- | ------------------ |
 | **Field** | **Required for Creation** | **Notes** | **DB_Field_Name** |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Terms** | | | |
+| ------------------ | ---------- | -------------------------- | ------------------ |
+| ____________________________________ | **TERMS** | ______________________________________ | __________________ |
 |Name - text (length: 50)|Required|Primary Key| |
 |Start Date - Date (MM/DD/YYYY)|Required| | |
 |End Date - Date (MM/DD/YYYY)|Required| | |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Center** | | | |
+| ____________________________________ | **CENTER** || __________________ |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **User Groups** |
+| ____________________________________ | **USER GROUPS** | ______________________________________ | __________________ |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Classroom** | | |
+| ____________________________________ | **CLASSROOM** | ______________________________________ | __________________ |
 |Name - text (length: 255)|Required|Primary Key| |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Student** | | | |
+| ____________________________________ | **STUDENTS** | ______________________________________ | __________________ |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
 |Middle Name - text (length: 255)|Optional| | |
@@ -39,8 +33,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: unlimited)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Tutor** | | | |
+| ____________________________________ | **TUTORS** | ______________________________________ | __________________ |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
 |Middle Name - text (length: 255)|Optional| | |
@@ -59,8 +52,7 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: 255)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Instructor** | | | |
+| ____________________________________ | **INSTRUCTORS** | ______________________________________ | __________________ |
 |User ID - text (length: 30)|Required|Primary Key| |
 |First Name - text (length: 255)|Required| | |
 |Middle Name - text (length: 255)|Optional| | |
@@ -79,14 +71,12 @@ Accudemia Data Exchange (ADX) uploads your CSV files into the Accudemia Amazon c
 |Zip Code - text (length: 255)|Optional| | |
 |Comments - text (length: 255)|Optional| | |
 |Active - boolean (True/False)|Optional| | |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Subject Areas / Courses** | | | |
+| ____________________________________ | **SUBJECT AREAS / COURSES** | ______________________________________ | __________________ |
 |Name - text (length: 255)|Required|Primary Key| |
 |Prefix - text (length: 15)|Required|Prefix+Code=Secondary Key| |
 |Code - text (length: 15)|Required|Prefix+Code=Secondary Key| |
 |Description - text (length: unlimited)|Optional| | |
-| ____________________________________ | __________ | ______________________________________ | __________________ |
-| **Class** | | | |
+| ____________________________________ | **CLASSES** | ______________________________________ | __________________ |
 |Registration Number - text (length: 30)|Required|Primary Key| |
 |Short Name - text (length: 100)|Required|Secondary Key| |
 |Postfix - text (length: 15)|Required|[Subject Area Prefix]+[Subject Area Code]+[ClassPostfix]=ClassID (Tertiary Key)| |
@@ -162,11 +152,9 @@ The key fields used for finding duplicates are the following:
 
 When exporting data, you have all the same fields above (that were on the import tables/fields) plus several additional areas based on data collected, such as visits, appointments, and more. Check the available fields below:
 
-| **Table** | | |
-| ------------------ | ---------- | ------------------ |
 | **Field** | **Exportable?** | **Notes** |
-| ____________________________________ | __________ | __________________ |
-| **Session Logs** | | |
+| ------------------ | ---------- | ------------------ |
+| ____________________________________ | **SESSION LOGS** | ______________________________________________ |
 | Log Type | Yes | This shows if they are "Student" or "Tutor" Logs. |
 | Sign-in Time | Yes | |
 | Sign-out Time | Yes | |
@@ -194,8 +182,7 @@ When exporting data, you have all the same fields above (that were on the import
 | Comments | Yes | |
 | Log ID | Yes | Session Log Primary Key |
 | Appointment ID | Yes | This is the Appointment Primary Key (Only shows if there's an assoc. appt.) |
-| ____________________________________ | __________ | __________________ |
-| **Appointments** | | |
+| ____________________________________ | **APPOINTMENTS** | ______________________________________________ |
 | Semester Name | Yes | This is the Semester Primary Key. |
 | Center Name | Yes | This is the Center Primary Key. |
 | Student User ID | Yes | This is the Student Primary Key. |
